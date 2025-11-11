@@ -1,0 +1,31 @@
+{
+  "name": "hono-emoji-logger",
+  "version": "1.0.0",
+  "description": "A colorful, emoji-enhanced logger middleware for Hono ⚡",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "pub": "npm run build && npm publish --access public"
+  },
+  "keywords": [
+    "hono",
+    "logger",
+    "middleware",
+    "emoji",
+    "colorful",
+    "bun"
+  ],
+  "author": "Ahmed Muhammad <a7mdmo74@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/a7mdmo74/hono-emoji-logger.git"
+  },
+  "dependencies": {
+    "hono": "^4.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0"
+  }
+}
