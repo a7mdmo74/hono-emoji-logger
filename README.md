@@ -24,6 +24,7 @@ export default app
 ## Example Output
 
 2025-11-11T10:47:22.121Z | 🔍 GET / → ✅ 200 (⚡ 2.34ms)
+
 2025-11-11T10:47:25.522Z | 📝 POST /login → ❌ 401 (🚀 135.11ms)
 
 ### License
